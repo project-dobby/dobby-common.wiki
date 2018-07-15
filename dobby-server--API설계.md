@@ -8,8 +8,8 @@
   - 검색하기
   - 유저 가입, 추가,삭제 등
 - 주간보고
-  - {projectName}/reports/{reportId}
-    - PUT, POST, DELETE, GET
+  - /projects/{projectName}/reports/{reportId}
+  - PUT, POST, DELETE, GET
 - 코멘트
   - /projects/{projectName}/reports/{reportsId}/comments
   - PUT, POST, DELETE, GET(paging)
