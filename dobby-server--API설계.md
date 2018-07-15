@@ -1,0 +1,32 @@
+# API 설계를 해보자
+- Use Case
+  - 회원가입을 할 수 있어야 한다
+  - 주간보고를 쓴다
+  - 주간보고에 코멘트, 태그를 쓸 수 있어야 한다
+  - 설정하기
+  - 프로젝트에 멤버 추가 삭제
+  - 검색하기
+  - 유저 가입, 추가,삭제 등
+- 주간보고
+  - {projectName}/reports/{reportId}
+    - PUT, POST, DELETE, GET
+- 코멘트
+  - /projects/{projectName}/reports/{reportsId}/comments
+  - PUT, POST, DELETE, GET(paging)
+- 태그
+  - /projects/{projectName}/reports/{reportsId}/tags
+  - PUT, POST, DELETE, GET(paging)
+- 설정
+	- /projects/{projectName}
+	- PUT, POST, DELETE, GET(paging)
+	- 권한처리
+- 멤버추가/수정
+   - /projects/{projectName}/members/{memberId}
+   - PUT, POST, DELETE, GET
+   - 이름/소속프로젝트들/권한(최고관리자/오너/멤버)
+- 검색
+   - /search?type=member,tag,project&query=cnabro
+   - 멤버검색, 태그검색, 프로젝트리스트검색
+- 유저정보 (가입, 정보조회, 수정)
+	- /users/{userId} 
+	- /users/{userId}/reports 기간은 queryParam
